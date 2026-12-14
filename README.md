@@ -9,6 +9,8 @@ Feito para praticar análise de logs e resposta a incidentes. Usa só a bibliote
 - Conta as linhas `Failed password` por IP, incluindo as de usuário inexistente (`invalid user`).
 - Lista os usuários que cada IP tentou. Muitos usuários diferentes indicam um robô testando nomes comuns; um usuário só indica um ataque direcionado (por exemplo, ao `root`).
 - Mostra a primeira e a última tentativa de cada IP, mesmo que o log esteja fora de ordem.
+- Lê os dois formatos de data do `auth.log`: o clássico (`Dec 14 10:22:31`) e o do Ubuntu 24.04 em diante (`2026-12-14T10:22:31.123456-03:00`).
+- Aceita IPv4 e IPv6, ignora linhas em que não há um IP válido depois do `from` e não para se o arquivo tiver caracteres em outra codificação.
 - Separa IPs externos (**ALERTA**) de IPs da rede interna (**VERIFICAR**), que costumam ser usuários errando a senha. As faixas internas são as da RFC 1918: `10.0.0.0/8`, `172.16.0.0/12` e `192.168.0.0/16`.
 - Pergunta como ordenar o relatório: por volume de falhas (triagem) ou por horário de início (investigação).
 
@@ -41,6 +43,7 @@ Exemplo de saída, com a ordenação por volume (opção 1):
 | `detector.py` | O script |
 | `exemplo_auth.log` | Log pequeno (14 linhas) para testar |
 | `auth_grande.log` | Log simulado de 600 linhas, com dois ataques e tráfego normal misturados |
+| `exemplo_ubuntu24.log` | Formato de data do Ubuntu 24.04, com casos difíceis: linha fora de ordem, texto que não é IP, linha cortada, IPv6 e caractere fora do UTF-8 |
 
 Os logs são fictícios. Os IPs externos usam as faixas reservadas para documentação (`203.0.113.0/24` e `198.51.100.0/24`).
 

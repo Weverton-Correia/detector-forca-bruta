@@ -4,6 +4,30 @@ import sys
 LIMITE = 5  # a partir de quantas falhas o IP é considerado suspeito
 
 
+def extrair_horario(lista):
+    """Devolve o horário (HH:MM:SS) da linha, nos dois formatos de data.
+
+    Formato antigo: Dec 14 10:22:31 servidor sshd[...]
+                    o horário é a 3ª palavra.
+    Formato novo (Ubuntu 24.04+): 2026-12-14T10:22:31.123456-03:00 servidor ...
+                    o horário vem na 1ª palavra, depois do "T".
+    """
+    primeira = lista[0]
+    if "T" in primeira and primeira[0].isdigit():
+        data, resto = primeira.split("T", 1)
+        return resto[:8]
+    return lista[2]
+
+
+def ip_valido(texto):
+    """True se o texto for um endereço IP (v4 ou v6)."""
+    try:
+        ipaddress.ip_address(texto)
+        return True
+    except ValueError:
+        return False
+
+
 def ler_falha(linha):
     """Lê uma linha de falha de login e devolve (horario, usuario, ip).
 
@@ -13,9 +37,13 @@ def ler_falha(linha):
     if "from" not in lista:
         return None
     posicao = lista.index("from")
-    horario = lista[2]
-    usuario = lista[posicao - 1]
+    if posicao + 1 >= len(lista):
+        return None
     ip = lista[posicao + 1]
+    if not ip_valido(ip):
+        return None
+    horario = extrair_horario(lista)
+    usuario = lista[posicao - 1]
     return horario, usuario, ip
 
 
@@ -40,7 +68,9 @@ def analisar(caminho):
                     "primeira": "08:00:12", "ultima": "11:40:03"}
     """
     dados = {}
-    with open(caminho, encoding="utf-8") as arquivo:
+    # errors="replace": se aparecer um caractere em outra codificação,
+    # ele vira "�" em vez de parar o script
+    with open(caminho, encoding="utf-8", errors="replace") as arquivo:
         for linha in arquivo:
             if "Failed password" not in linha:
                 continue

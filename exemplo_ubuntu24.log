@@ -1,0 +1,15 @@
+2026-12-14T10:21:31.123456-03:00 servidor sshd[121]: Failed password for root from 203.0.113.9 port 40021 ssh2
+2026-12-14T10:22:31.123456-03:00 servidor sshd[122]: Failed password for root from 203.0.113.9 port 40022 ssh2
+2026-12-14T10:23:31.123456-03:00 servidor sshd[123]: Failed password for root from 203.0.113.9 port 40023 ssh2
+2026-12-14T10:24:31.123456-03:00 servidor sshd[124]: Failed password for root from 203.0.113.9 port 40024 ssh2
+2026-12-14T10:25:31.123456-03:00 servidor sshd[125]: Failed password for root from 203.0.113.9 port 40025 ssh2
+2026-12-14T10:26:31.123456-03:00 servidor sshd[126]: Failed password for root from 203.0.113.9 port 40026 ssh2
+2026-12-14T09:58:02.000001-03:00 servidor sshd[130]: Failed password for invalid user admin from 203.0.113.9 port 40030 ssh2
+2026-12-14T10:40:00.5-03:00 servidor sshd[131]: Failed password for root from desconhecido port 1 ssh2
+2026-12-14T10:41:00.5-03:00 servidor sshd[132]: Failed password for root from
+2026-12-14T11:01:00.000000-03:00 servidor sshd[141]: Failed password for invalid user admin from 2001:db8::bad port 51001 ssh2
+2026-12-14T11:02:00.000000-03:00 servidor sshd[142]: Failed password for invalid user admin from 2001:db8::bad port 51002 ssh2
+2026-12-14T11:03:00.000000-03:00 servidor sshd[143]: Failed password for invalid user admin from 2001:db8::bad port 51003 ssh2
+2026-12-14T11:04:00.000000-03:00 servidor sshd[144]: Failed password for invalid user admin from 2001:db8::bad port 51004 ssh2
+2026-12-14T11:05:00.000000-03:00 servidor sshd[145]: Failed password for invalid user admin from 2001:db8::bad port 51005 ssh2
+2026-12-14T11:10:00.000000-03:00 servidor sshd[150]: Failed password for josé from 192.168.0.60 port 5 ssh2
