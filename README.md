@@ -1,5 +1,7 @@
 # Detector de força bruta em logs de autenticação
 
+[![CI](https://github.com/Weverton-Correia/detector-forca-bruta/actions/workflows/ci.yml/badge.svg)](https://github.com/Weverton-Correia/detector-forca-bruta/actions/workflows/ci.yml)
+
 Script em Python que lê logs de autenticação do Linux (`/var/log/auth.log`) e do Windows (evento 4625 em XML, CSV ou Excel), encontra tentativas de login que falharam e monta um relatório de triagem: quais IPs atacaram, quantas vezes, quais usuários tentaram e em que janela de horário.
 
 Feito para praticar análise de logs e resposta a incidentes. Usa só a biblioteca padrão do Python, exceto para ler Excel (`openpyxl`).
