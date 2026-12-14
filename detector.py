@@ -1,5 +1,8 @@
+import csv
+import datetime
 import ipaddress
 import sys
+import xml.etree.ElementTree as ET
 
 LIMITE = 5  # a partir de quantas falhas o IP é considerado suspeito
 
@@ -60,14 +63,14 @@ def atualizar_horarios(info, horario):
         info["ultima"] = horario
 
 
-def analisar(caminho):
-    """Lê o log e devolve um dicionário com os dados de cada IP.
+# ---------------------------------------------------------------------------
+# Leitores: cada um lê um tipo de arquivo e devolve uma lista de falhas,
+# sempre no mesmo formato: (horario, usuario, ip).
+# ---------------------------------------------------------------------------
 
-    Exemplo de um item:
-    "203.0.113.9": {"falhas": 178, "usuarios": ["pi", "admin"],
-                    "primeira": "08:00:12", "ultima": "11:40:03"}
-    """
-    dados = {}
+def ler_log_linux(caminho):
+    """Lê um auth.log do Linux e devolve as falhas de login do SSH."""
+    falhas = []
     # errors="replace": se aparecer um caractere em outra codificação,
     # ele vira "�" em vez de parar o script
     with open(caminho, encoding="utf-8", errors="replace") as arquivo:
@@ -75,30 +78,170 @@ def analisar(caminho):
             if "Failed password" not in linha:
                 continue
             falha = ler_falha(linha)
-            if falha is None:
-                continue
-            horario, usuario, ip = falha
+            if falha is not None:
+                falhas.append(falha)
+    return falhas
 
-            if ip not in dados:
-                dados[ip] = {
-                    "falhas": 0,
-                    "usuarios": [],
-                    "primeira": horario,
-                    "ultima": horario,
-                }
 
-            dados[ip]["falhas"] = dados[ip]["falhas"] + 1
-            atualizar_horarios(dados[ip], horario)
-            if usuario not in dados[ip]["usuarios"]:
-                dados[ip]["usuarios"].append(usuario)
+def horario_de(valor):
+    """Converte o horário de um evento do Windows para "HH:MM:SS".
+
+    Aceita os jeitos mais comuns em que ele aparece:
+    - "2026-12-14T13:22:31.1234567Z"  (XML do Windows)
+    - "14/12/2026 10:22:31"           (CSV ou Excel exportado)
+    - um valor de data e hora do Excel (datetime)
+    """
+    if isinstance(valor, datetime.datetime):
+        return valor.strftime("%H:%M:%S")
+    texto = str(valor).strip()
+    if "T" in texto:
+        return texto.split("T", 1)[1][:8]
+    return texto.split()[-1][:8]
+
+
+def ler_xml_windows(caminho):
+    """Lê eventos do Windows exportados em XML e devolve as falhas (ID 4625).
+
+    Funciona com o XML do Visualizador de Eventos ("Salvar como XML") e com
+    a saída do comando:
+        wevtutil qe Security /q:"*[System[(EventID=4625)]]" /f:xml
+    """
+    with open(caminho, encoding="utf-8-sig", errors="replace") as arquivo:
+        texto = arquivo.read()
+
+    # O wevtutil gera vários <Event> soltos, sem uma tag em volta de todos.
+    # O XML exige uma tag "raiz", então colocamos uma se precisar.
+    try:
+        raiz = ET.fromstring(texto)
+    except ET.ParseError:
+        raiz = ET.fromstring("<Eventos>" + texto + "</Eventos>")
+
+    falhas = []
+    # "{*}" ignora o namespace que o Windows coloca em todas as tags
+    for evento in raiz.iterfind(".//{*}Event"):
+        if evento.findtext("{*}System/{*}EventID") != "4625":
+            continue
+        quando = evento.find("{*}System/{*}TimeCreated").get("SystemTime")
+
+        campos = {}
+        for dado in evento.findall("{*}EventData/{*}Data"):
+            campos[dado.get("Name")] = dado.text
+
+        ip = campos.get("IpAddress")
+        if not ip or not ip_valido(ip):
+            continue
+        usuario = campos.get("TargetUserName") or "?"
+        falhas.append((horario_de(quando), usuario, ip))
+    return falhas
+
+
+# Nomes de coluna aceitos nas planilhas (em minúsculas)
+COLUNAS = {
+    "horario": ["timecreated", "horario", "horário", "data", "date"],
+    "usuario": ["targetusername", "usuario", "usuário", "user"],
+    "ip": ["ipaddress", "ip"],
+    "id": ["id", "eventid"],
+}
+
+
+def achar_coluna(cabecalho, campo):
+    """Devolve a posição da coluna do campo no cabeçalho, ou None."""
+    nomes = [str(nome).strip().lower() for nome in cabecalho]
+    for aceito in COLUNAS[campo]:
+        if aceito in nomes:
+            return nomes.index(aceito)
+    return None
+
+
+def falhas_da_tabela(linhas):
+    """Recebe as linhas de uma planilha (a 1ª é o cabeçalho) e devolve as falhas."""
+    cabecalho = linhas[0]
+    col_horario = achar_coluna(cabecalho, "horario")
+    col_usuario = achar_coluna(cabecalho, "usuario")
+    col_ip = achar_coluna(cabecalho, "ip")
+    col_id = achar_coluna(cabecalho, "id")
+    if col_horario is None or col_usuario is None or col_ip is None:
+        print("A planilha precisa das colunas TimeCreated, TargetUserName e IpAddress.")
+        sys.exit(1)
+
+    falhas = []
+    for linha in linhas[1:]:
+        if col_id is not None and str(linha[col_id]).strip() != "4625":
+            continue
+        ip = str(linha[col_ip]).strip()
+        if not ip_valido(ip):
+            continue
+        falhas.append((horario_de(linha[col_horario]), str(linha[col_usuario]), ip))
+    return falhas
+
+
+def ler_csv(caminho):
+    """Lê eventos do Windows de um CSV (separado por vírgula ou ponto e vírgula)."""
+    with open(caminho, encoding="utf-8-sig", errors="replace", newline="") as arquivo:
+        primeira_linha = arquivo.readline()
+        arquivo.seek(0)
+        # O Excel em português usa ";" como separador
+        separador = ";" if ";" in primeira_linha else ","
+        linhas = list(csv.reader(arquivo, delimiter=separador))
+    return falhas_da_tabela(linhas)
+
+
+def ler_excel(caminho):
+    """Lê eventos do Windows da primeira aba de uma planilha .xlsx."""
+    try:
+        import openpyxl
+    except ImportError:
+        print("Para ler Excel, instale a biblioteca: pip install openpyxl")
+        sys.exit(1)
+    planilha = openpyxl.load_workbook(caminho, read_only=True, data_only=True)
+    linhas = list(planilha.active.iter_rows(values_only=True))
+    planilha.close()
+    return falhas_da_tabela(linhas)
+
+
+def ler_falhas(caminho):
+    """Escolhe o leitor certo pela extensão do arquivo."""
+    extensao = caminho.lower().rsplit(".", 1)[-1]
+    if extensao == "xml":
+        return ler_xml_windows(caminho)
+    if extensao == "xlsx":
+        return ler_excel(caminho)
+    if extensao == "csv":
+        return ler_csv(caminho)
+    return ler_log_linux(caminho)
+
+
+def analisar(caminho):
+    """Lê o arquivo e devolve um dicionário com os dados de cada IP.
+
+    Exemplo de um item:
+    "203.0.113.9": {"falhas": 178, "usuarios": ["pi", "admin"],
+                    "primeira": "08:00:12", "ultima": "11:40:03"}
+    """
+    dados = {}
+    for horario, usuario, ip in ler_falhas(caminho):
+        if ip not in dados:
+            dados[ip] = {
+                "falhas": 0,
+                "usuarios": [],
+                "primeira": horario,
+                "ultima": horario,
+            }
+
+        dados[ip]["falhas"] = dados[ip]["falhas"] + 1
+        atualizar_horarios(dados[ip], horario)
+        if usuario not in dados[ip]["usuarios"]:
+            dados[ip]["usuarios"].append(usuario)
     return dados
 
 
-# As 3 faixas de rede interna (RFC 1918)
+# As 3 faixas de rede interna (RFC 1918) e o loopback (a própria máquina)
 REDES_INTERNAS = [
     ipaddress.ip_network("10.0.0.0/8"),
     ipaddress.ip_network("172.16.0.0/12"),
     ipaddress.ip_network("192.168.0.0/16"),
+    ipaddress.ip_network("127.0.0.0/8"),
+    ipaddress.ip_network("::1/128"),
 ]
 
 
