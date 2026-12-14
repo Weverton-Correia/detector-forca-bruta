@@ -1,0 +1,600 @@
+Dec 14 08:00:05 servidor sshd[2001]: Failed password for root from 198.51.100.23 port 59101 ssh2
+Dec 14 08:00:09 servidor sshd[2002]: Accepted password for joao from 192.168.0.52 port 57493 ssh2
+Dec 14 08:00:11 servidor sshd[2003]: Accepted password for weverton from 192.168.0.50 port 58836 ssh2
+Dec 14 08:00:12 servidor sshd[2004]: Failed password for invalid user pi from 203.0.113.9 port 40938 ssh2
+Dec 14 08:00:30 servidor sshd[2005]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:00:35 servidor sshd[2006]: Failed password for invalid user guest from 45.33.79.105 port 45034 ssh2
+Dec 14 08:00:51 servidor CRON[2007]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:00:54 servidor sshd[2008]: Failed password for root from 198.51.100.23 port 46521 ssh2
+Dec 14 08:01:05 servidor sshd[2009]: Accepted password for joao from 192.168.0.52 port 54416 ssh2
+Dec 14 08:01:16 servidor sshd[2010]: Accepted password for weverton from 192.168.0.50 port 55450 ssh2
+Dec 14 08:01:20 servidor sshd[2011]: Disconnected from authenticating user root 198.51.100.23 port 40617 [preauth]
+Dec 14 08:01:22 servidor sshd[2012]: Failed password for invalid user oracle from 203.0.113.9 port 41392 ssh2
+Dec 14 08:01:35 servidor sshd[2013]: Failed password for root from 198.51.100.23 port 45982 ssh2
+Dec 14 08:01:48 servidor sshd[2014]: Accepted password for weverton from 192.168.0.51 port 50277 ssh2
+Dec 14 08:02:05 servidor sshd[2015]: Failed password for invalid user postgres from 203.0.113.9 port 56168 ssh2
+Dec 14 08:02:24 servidor sshd[2016]: Failed password for invalid user pi from 203.0.113.9 port 51594 ssh2
+Dec 14 08:02:27 servidor sshd[2017]: Accepted password for joao from 192.168.0.51 port 54575 ssh2
+Dec 14 08:02:37 servidor sshd[2018]: Invalid user oracle from 203.0.113.9 port 46201
+Dec 14 08:02:51 servidor sshd[2019]: Accepted password for joao from 192.168.0.52 port 59006 ssh2
+Dec 14 08:02:53 servidor CRON[2020]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:03:04 servidor sshd[2021]: Failed password for invalid user admin from 203.0.113.9 port 43466 ssh2
+Dec 14 08:03:11 servidor sshd[2022]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:03:19 servidor sshd[2023]: Failed password for invalid user test from 203.0.113.9 port 48814 ssh2
+Dec 14 08:03:26 servidor CRON[2024]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:03:40 servidor CRON[2025]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:03:41 servidor sshd[2026]: Failed password for invalid user ubuntu from 45.33.156.65 port 45314 ssh2
+Dec 14 08:03:49 servidor sshd[2027]: Failed password for root from 198.51.100.23 port 59129 ssh2
+Dec 14 08:03:58 servidor sshd[2028]: Failed password for root from 198.51.100.23 port 54883 ssh2
+Dec 14 08:04:12 servidor sshd[2029]: Failed password for root from 198.51.100.23 port 55765 ssh2
+Dec 14 08:04:14 servidor sshd[2030]: Accepted password for weverton from 192.168.0.51 port 58158 ssh2
+Dec 14 08:04:23 servidor sshd[2031]: Accepted password for joao from 192.168.0.52 port 55758 ssh2
+Dec 14 08:04:37 servidor sshd[2032]: Disconnected from authenticating user root 198.51.100.23 port 57208 [preauth]
+Dec 14 08:04:47 servidor CRON[2033]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:04:51 servidor sshd[2034]: Failed password for invalid user ubuntu from 203.0.113.9 port 40127 ssh2
+Dec 14 08:05:00 servidor sshd[2035]: Failed password for invalid user test from 203.0.113.9 port 45680 ssh2
+Dec 14 08:05:09 servidor sshd[2036]: Failed password for weverton from 192.168.0.52 port 58268 ssh2
+Dec 14 08:05:16 servidor sshd[2037]: Disconnected from authenticating user root 198.51.100.23 port 58837 [preauth]
+Dec 14 08:05:21 servidor sshd[2038]: Failed password for root from 198.51.100.23 port 44341 ssh2
+Dec 14 08:05:22 servidor sshd[2039]: Failed password for root from 198.51.100.23 port 47275 ssh2
+Dec 14 08:05:31 servidor sshd[2040]: Invalid user ubuntu from 203.0.113.9 port 45161
+Dec 14 08:05:42 servidor sshd[2041]: Failed password for maria from 192.168.0.52 port 51311 ssh2
+Dec 14 08:06:02 servidor sshd[2042]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:06:08 servidor sshd[2043]: Failed password for invalid user guest from 203.0.113.9 port 58638 ssh2
+Dec 14 08:06:18 servidor sshd[2044]: Accepted password for weverton from 192.168.0.52 port 54812 ssh2
+Dec 14 08:06:30 servidor sshd[2045]: Failed password for invalid user test from 203.0.113.9 port 59823 ssh2
+Dec 14 08:06:34 servidor sshd[2046]: Failed password for root from 198.51.100.23 port 47155 ssh2
+Dec 14 08:06:39 servidor sshd[2047]: Failed password for invalid user pi from 203.0.113.9 port 58209 ssh2
+Dec 14 08:06:48 servidor sshd[2048]: Failed password for invalid user oracle from 203.0.113.9 port 57223 ssh2
+Dec 14 08:06:52 servidor sshd[2049]: Failed password for root from 198.51.100.23 port 41039 ssh2
+Dec 14 08:06:54 servidor sshd[2050]: Failed password for invalid user root from 203.0.113.9 port 59321 ssh2
+Dec 14 08:07:08 servidor sshd[2051]: Accepted password for joao from 192.168.0.52 port 59302 ssh2
+Dec 14 08:07:18 servidor CRON[2052]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:07:29 servidor sshd[2053]: Failed password for invalid user user from 203.0.113.9 port 54878 ssh2
+Dec 14 08:07:37 servidor sshd[2054]: Failed password for invalid user test from 45.33.158.233 port 49765 ssh2
+Dec 14 08:07:41 servidor sshd[2055]: Failed password for invalid user oracle from 203.0.113.9 port 52100 ssh2
+Dec 14 08:07:52 servidor sshd[2056]: Failed password for invalid user postgres from 203.0.113.9 port 50329 ssh2
+Dec 14 08:08:09 servidor sshd[2057]: Failed password for root from 198.51.100.23 port 42426 ssh2
+Dec 14 08:08:27 servidor sshd[2058]: Failed password for invalid user root from 203.0.113.9 port 54851 ssh2
+Dec 14 08:08:38 servidor sshd[2059]: Disconnected from authenticating user root 198.51.100.23 port 56050 [preauth]
+Dec 14 08:08:47 servidor sshd[2060]: Invalid user postgres from 203.0.113.9 port 54033
+Dec 14 08:08:56 servidor sshd[2061]: Accepted password for joao from 192.168.0.52 port 54109 ssh2
+Dec 14 08:09:03 servidor CRON[2062]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:09:12 servidor sshd[2063]: Failed password for invalid user deploy from 203.0.113.9 port 54044 ssh2
+Dec 14 08:09:28 servidor sshd[2064]: Failed password for invalid user deploy from 203.0.113.9 port 45607 ssh2
+Dec 14 08:09:31 servidor sshd[2065]: Disconnected from authenticating user root 198.51.100.23 port 45449 [preauth]
+Dec 14 08:09:41 servidor sshd[2066]: Invalid user test from 203.0.113.9 port 46069
+Dec 14 08:10:01 servidor sshd[2067]: Accepted password for maria from 192.168.0.52 port 58882 ssh2
+Dec 14 08:10:19 servidor sshd[2068]: Failed password for invalid user deploy from 203.0.113.9 port 48358 ssh2
+Dec 14 08:10:21 servidor sshd[2069]: Failed password for root from 198.51.100.23 port 56722 ssh2
+Dec 14 08:10:23 servidor sshd[2070]: Failed password for invalid user oracle from 203.0.113.9 port 50139 ssh2
+Dec 14 08:10:30 servidor sshd[2071]: Failed password for invalid user root from 203.0.113.9 port 57888 ssh2
+Dec 14 08:10:34 servidor sshd[2072]: Accepted password for maria from 192.168.0.50 port 51369 ssh2
+Dec 14 08:10:53 servidor sshd[2073]: Failed password for invalid user pi from 203.0.113.9 port 57645 ssh2
+Dec 14 08:11:11 servidor sshd[2074]: Failed password for maria from 192.168.0.52 port 51061 ssh2
+Dec 14 08:11:31 servidor sshd[2075]: Failed password for invalid user user from 45.33.18.56 port 57476 ssh2
+Dec 14 08:11:40 servidor CRON[2076]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:11:45 servidor sshd[2077]: Invalid user postgres from 203.0.113.9 port 54303
+Dec 14 08:11:56 servidor CRON[2078]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:12:05 servidor sshd[2079]: Invalid user pi from 203.0.113.9 port 56588
+Dec 14 08:12:07 servidor sshd[2080]: Failed password for invalid user ubuntu from 203.0.113.9 port 44642 ssh2
+Dec 14 08:12:19 servidor CRON[2081]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:12:37 servidor sshd[2082]: Accepted password for weverton from 192.168.0.52 port 55632 ssh2
+Dec 14 08:12:39 servidor sshd[2083]: Disconnected from authenticating user root 198.51.100.23 port 53313 [preauth]
+Dec 14 08:12:45 servidor sshd[2084]: Failed password for invalid user root from 203.0.113.9 port 43212 ssh2
+Dec 14 08:12:57 servidor CRON[2085]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:13:06 servidor sshd[2086]: Failed password for invalid user root from 45.33.81.77 port 41374 ssh2
+Dec 14 08:13:11 servidor sshd[2087]: Failed password for invalid user postgres from 45.33.219.236 port 50427 ssh2
+Dec 14 08:13:18 servidor sshd[2088]: Accepted password for joao from 192.168.0.52 port 52765 ssh2
+Dec 14 08:13:20 servidor CRON[2089]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:13:29 servidor sshd[2090]: Failed password for invalid user guest from 203.0.113.9 port 41708 ssh2
+Dec 14 08:13:47 servidor CRON[2091]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:14:03 servidor CRON[2092]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:14:08 servidor sshd[2093]: Invalid user admin from 203.0.113.9 port 52982
+Dec 14 08:14:23 servidor sshd[2094]: Failed password for invalid user postgres from 203.0.113.9 port 45351 ssh2
+Dec 14 08:14:41 servidor sshd[2095]: Failed password for invalid user user from 45.33.73.249 port 57063 ssh2
+Dec 14 08:15:00 servidor sshd[2096]: Failed password for invalid user deploy from 203.0.113.9 port 41013 ssh2
+Dec 14 08:15:07 servidor sshd[2097]: Failed password for joao from 192.168.0.51 port 50036 ssh2
+Dec 14 08:15:19 servidor sshd[2098]: Failed password for root from 198.51.100.23 port 50763 ssh2
+Dec 14 08:15:25 servidor sshd[2099]: Accepted password for joao from 192.168.0.52 port 57803 ssh2
+Dec 14 08:15:43 servidor sshd[2100]: Failed password for maria from 192.168.0.51 port 52896 ssh2
+Dec 14 08:15:58 servidor sshd[2101]: Failed password for invalid user guest from 203.0.113.9 port 57517 ssh2
+Dec 14 08:16:14 servidor sshd[2102]: Failed password for invalid user oracle from 203.0.113.9 port 51934 ssh2
+Dec 14 08:16:23 servidor sshd[2103]: Failed password for invalid user deploy from 203.0.113.9 port 46817 ssh2
+Dec 14 08:16:40 servidor sshd[2104]: Invalid user pi from 203.0.113.9 port 43806
+Dec 14 08:16:45 servidor sshd[2105]: Accepted password for weverton from 192.168.0.52 port 56656 ssh2
+Dec 14 08:17:00 servidor sshd[2106]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:17:04 servidor sshd[2107]: Failed password for invalid user guest from 203.0.113.9 port 47369 ssh2
+Dec 14 08:17:12 servidor sshd[2108]: Failed password for invalid user guest from 203.0.113.9 port 58789 ssh2
+Dec 14 08:17:20 servidor sshd[2109]: Failed password for invalid user oracle from 203.0.113.9 port 45300 ssh2
+Dec 14 08:17:23 servidor sshd[2110]: Failed password for invalid user pi from 203.0.113.9 port 59728 ssh2
+Dec 14 08:17:42 servidor sshd[2111]: Disconnected from authenticating user root 198.51.100.23 port 42492 [preauth]
+Dec 14 08:17:53 servidor sshd[2112]: Failed password for invalid user admin from 203.0.113.9 port 45289 ssh2
+Dec 14 08:17:55 servidor sshd[2113]: Accepted password for weverton from 192.168.0.51 port 58174 ssh2
+Dec 14 08:18:09 servidor sshd[2114]: Failed password for invalid user postgres from 203.0.113.9 port 48665 ssh2
+Dec 14 08:18:23 servidor sshd[2115]: Failed password for invalid user guest from 203.0.113.9 port 43552 ssh2
+Dec 14 08:18:38 servidor sshd[2116]: Failed password for invalid user pi from 203.0.113.9 port 53408 ssh2
+Dec 14 08:18:39 servidor sshd[2117]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:18:43 servidor sshd[2118]: Accepted password for joao from 192.168.0.51 port 55760 ssh2
+Dec 14 08:18:51 servidor sshd[2119]: Failed password for root from 198.51.100.23 port 40591 ssh2
+Dec 14 08:19:07 servidor sshd[2120]: Accepted password for joao from 192.168.0.50 port 59446 ssh2
+Dec 14 08:19:27 servidor sshd[2121]: Failed password for invalid user pi from 203.0.113.9 port 46211 ssh2
+Dec 14 08:19:42 servidor sshd[2122]: Disconnected from authenticating user root 198.51.100.23 port 57799 [preauth]
+Dec 14 08:19:54 servidor sshd[2123]: Failed password for weverton from 192.168.0.50 port 51268 ssh2
+Dec 14 08:20:02 servidor sshd[2124]: Accepted password for maria from 192.168.0.52 port 53470 ssh2
+Dec 14 08:20:08 servidor sshd[2125]: Failed password for invalid user pi from 45.33.47.89 port 40042 ssh2
+Dec 14 08:20:25 servidor sshd[2126]: Failed password for root from 198.51.100.23 port 59777 ssh2
+Dec 14 08:20:29 servidor sshd[2127]: Accepted password for weverton from 192.168.0.52 port 54481 ssh2
+Dec 14 08:20:36 servidor sshd[2128]: Failed password for invalid user admin from 203.0.113.9 port 53846 ssh2
+Dec 14 08:20:47 servidor CRON[2129]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:20:56 servidor sshd[2130]: Failed password for invalid user user from 203.0.113.9 port 56212 ssh2
+Dec 14 08:21:13 servidor sshd[2131]: Accepted password for joao from 192.168.0.51 port 52515 ssh2
+Dec 14 08:21:14 servidor sshd[2132]: Failed password for root from 198.51.100.23 port 54334 ssh2
+Dec 14 08:21:23 servidor sshd[2133]: Failed password for joao from 192.168.0.52 port 52789 ssh2
+Dec 14 08:21:29 servidor sshd[2134]: Accepted password for joao from 192.168.0.50 port 59809 ssh2
+Dec 14 08:21:38 servidor sshd[2135]: Failed password for weverton from 192.168.0.52 port 51475 ssh2
+Dec 14 08:21:42 servidor sshd[2136]: Failed password for invalid user ubuntu from 45.33.78.20 port 49019 ssh2
+Dec 14 08:21:57 servidor sshd[2137]: Failed password for invalid user oracle from 203.0.113.9 port 47030 ssh2
+Dec 14 08:22:05 servidor sshd[2138]: Invalid user admin from 203.0.113.9 port 56938
+Dec 14 08:22:16 servidor sshd[2139]: Failed password for invalid user test from 203.0.113.9 port 45477 ssh2
+Dec 14 08:22:22 servidor sshd[2140]: Failed password for invalid user admin from 45.33.3.207 port 54587 ssh2
+Dec 14 08:22:29 servidor sshd[2141]: Failed password for invalid user test from 203.0.113.9 port 43276 ssh2
+Dec 14 08:22:46 servidor CRON[2142]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:22:51 servidor sshd[2143]: Invalid user root from 203.0.113.9 port 40072
+Dec 14 08:23:09 servidor sshd[2144]: Disconnected from authenticating user root 198.51.100.23 port 45043 [preauth]
+Dec 14 08:23:20 servidor sshd[2145]: Failed password for invalid user user from 203.0.113.9 port 40645 ssh2
+Dec 14 08:23:35 servidor sshd[2146]: Accepted password for weverton from 192.168.0.52 port 56037 ssh2
+Dec 14 08:23:42 servidor sshd[2147]: Accepted password for joao from 192.168.0.51 port 52617 ssh2
+Dec 14 08:23:58 servidor sshd[2148]: Failed password for invalid user deploy from 203.0.113.9 port 55799 ssh2
+Dec 14 08:24:02 servidor sshd[2149]: Invalid user ubuntu from 203.0.113.9 port 43764
+Dec 14 08:24:14 servidor sshd[2150]: Failed password for invalid user admin from 45.33.99.148 port 42722 ssh2
+Dec 14 08:24:22 servidor sshd[2151]: Disconnected from authenticating user root 198.51.100.23 port 45273 [preauth]
+Dec 14 08:24:40 servidor sshd[2152]: Accepted password for joao from 192.168.0.52 port 55258 ssh2
+Dec 14 08:24:54 servidor sshd[2153]: Failed password for invalid user guest from 203.0.113.9 port 47522 ssh2
+Dec 14 08:24:56 servidor sshd[2154]: Accepted password for maria from 192.168.0.51 port 57901 ssh2
+Dec 14 08:25:09 servidor sshd[2155]: Failed password for invalid user deploy from 203.0.113.9 port 57655 ssh2
+Dec 14 08:25:11 servidor sshd[2156]: Failed password for invalid user user from 45.33.90.153 port 44402 ssh2
+Dec 14 08:25:30 servidor sshd[2157]: Failed password for invalid user root from 203.0.113.9 port 58856 ssh2
+Dec 14 08:25:47 servidor sshd[2158]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:26:04 servidor sshd[2159]: Failed password for root from 198.51.100.23 port 43247 ssh2
+Dec 14 08:26:14 servidor sshd[2160]: Invalid user admin from 203.0.113.9 port 47695
+Dec 14 08:26:25 servidor sshd[2161]: Disconnected from authenticating user root 198.51.100.23 port 58746 [preauth]
+Dec 14 08:26:38 servidor sshd[2162]: Invalid user user from 203.0.113.9 port 50705
+Dec 14 08:26:52 servidor sshd[2163]: Invalid user guest from 203.0.113.9 port 48419
+Dec 14 08:27:03 servidor sshd[2164]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:27:14 servidor sshd[2165]: Failed password for root from 198.51.100.23 port 43919 ssh2
+Dec 14 08:27:18 servidor sshd[2166]: Accepted password for maria from 192.168.0.52 port 53548 ssh2
+Dec 14 08:27:29 servidor sshd[2167]: Accepted password for joao from 192.168.0.51 port 59231 ssh2
+Dec 14 08:27:41 servidor sshd[2168]: Failed password for joao from 192.168.0.51 port 53433 ssh2
+Dec 14 08:27:50 servidor sshd[2169]: Invalid user pi from 203.0.113.9 port 51484
+Dec 14 08:28:10 servidor sshd[2170]: Failed password for root from 198.51.100.23 port 46306 ssh2
+Dec 14 08:28:21 servidor sshd[2171]: Disconnected from authenticating user root 198.51.100.23 port 55332 [preauth]
+Dec 14 08:28:38 servidor sshd[2172]: Failed password for invalid user guest from 45.33.126.93 port 45758 ssh2
+Dec 14 08:28:44 servidor sshd[2173]: Failed password for maria from 192.168.0.52 port 58661 ssh2
+Dec 14 08:28:58 servidor sshd[2174]: Disconnected from authenticating user root 198.51.100.23 port 40913 [preauth]
+Dec 14 08:29:04 servidor sshd[2175]: Failed password for invalid user root from 203.0.113.9 port 53857 ssh2
+Dec 14 08:29:15 servidor sshd[2176]: Failed password for invalid user pi from 203.0.113.9 port 54907 ssh2
+Dec 14 08:29:32 servidor sshd[2177]: Accepted password for maria from 192.168.0.50 port 55513 ssh2
+Dec 14 08:29:51 servidor sshd[2178]: Failed password for invalid user user from 203.0.113.9 port 50512 ssh2
+Dec 14 08:30:03 servidor CRON[2179]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:30:05 servidor sshd[2180]: Failed password for invalid user pi from 203.0.113.9 port 53422 ssh2
+Dec 14 08:30:22 servidor sshd[2181]: Invalid user pi from 203.0.113.9 port 41489
+Dec 14 08:30:38 servidor CRON[2182]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:30:51 servidor sshd[2183]: Invalid user oracle from 203.0.113.9 port 50977
+Dec 14 08:30:57 servidor sshd[2184]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:31:03 servidor sshd[2185]: Failed password for invalid user oracle from 203.0.113.9 port 41753 ssh2
+Dec 14 08:31:06 servidor sshd[2186]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:31:14 servidor sshd[2187]: Failed password for root from 198.51.100.23 port 59608 ssh2
+Dec 14 08:31:25 servidor sshd[2188]: Failed password for invalid user user from 203.0.113.9 port 55690 ssh2
+Dec 14 08:31:35 servidor sshd[2189]: Failed password for invalid user postgres from 203.0.113.9 port 49082 ssh2
+Dec 14 08:31:46 servidor sshd[2190]: Failed password for invalid user postgres from 203.0.113.9 port 44199 ssh2
+Dec 14 08:31:50 servidor sshd[2191]: Invalid user root from 203.0.113.9 port 50037
+Dec 14 08:32:07 servidor sshd[2192]: Failed password for invalid user oracle from 203.0.113.9 port 56132 ssh2
+Dec 14 08:32:12 servidor sshd[2193]: Failed password for invalid user guest from 203.0.113.9 port 56427 ssh2
+Dec 14 08:32:32 servidor sshd[2194]: Failed password for invalid user oracle from 203.0.113.9 port 48154 ssh2
+Dec 14 08:32:39 servidor sshd[2195]: Accepted password for joao from 192.168.0.51 port 51094 ssh2
+Dec 14 08:32:41 servidor CRON[2196]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:32:55 servidor sshd[2197]: Failed password for invalid user pi from 203.0.113.9 port 53928 ssh2
+Dec 14 08:33:00 servidor sshd[2198]: Accepted password for joao from 192.168.0.51 port 51331 ssh2
+Dec 14 08:33:16 servidor sshd[2199]: Failed password for root from 198.51.100.23 port 51518 ssh2
+Dec 14 08:33:32 servidor sshd[2200]: Failed password for invalid user deploy from 203.0.113.9 port 54697 ssh2
+Dec 14 08:33:37 servidor sshd[2201]: Disconnected from authenticating user root 198.51.100.23 port 50306 [preauth]
+Dec 14 08:33:55 servidor sshd[2202]: Failed password for invalid user pi from 203.0.113.9 port 58738 ssh2
+Dec 14 08:34:11 servidor sshd[2203]: Failed password for invalid user ubuntu from 45.33.199.171 port 47181 ssh2
+Dec 14 08:34:25 servidor sshd[2204]: Failed password for invalid user test from 203.0.113.9 port 57516 ssh2
+Dec 14 08:34:34 servidor sshd[2205]: Failed password for joao from 192.168.0.50 port 52783 ssh2
+Dec 14 08:34:49 servidor sshd[2206]: Failed password for invalid user guest from 203.0.113.9 port 59263 ssh2
+Dec 14 08:34:55 servidor sshd[2207]: Failed password for root from 198.51.100.23 port 51026 ssh2
+Dec 14 08:34:59 servidor sshd[2208]: Accepted password for maria from 192.168.0.51 port 56251 ssh2
+Dec 14 08:35:00 servidor sshd[2209]: Failed password for invalid user admin from 203.0.113.9 port 40201 ssh2
+Dec 14 08:35:02 servidor sshd[2210]: Accepted password for maria from 192.168.0.51 port 51760 ssh2
+Dec 14 08:35:15 servidor sshd[2211]: Accepted password for joao from 192.168.0.50 port 52615 ssh2
+Dec 14 08:35:32 servidor sshd[2212]: Failed password for root from 198.51.100.23 port 56836 ssh2
+Dec 14 08:35:36 servidor sshd[2213]: Failed password for invalid user guest from 203.0.113.9 port 44994 ssh2
+Dec 14 08:35:56 servidor sshd[2214]: Accepted password for weverton from 192.168.0.50 port 57478 ssh2
+Dec 14 08:36:07 servidor sshd[2215]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:36:22 servidor sshd[2216]: Failed password for invalid user postgres from 203.0.113.9 port 54539 ssh2
+Dec 14 08:36:38 servidor sshd[2217]: Failed password for invalid user test from 203.0.113.9 port 46705 ssh2
+Dec 14 08:36:44 servidor sshd[2218]: Accepted password for joao from 192.168.0.51 port 53367 ssh2
+Dec 14 08:36:47 servidor sshd[2219]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:37:03 servidor sshd[2220]: Failed password for invalid user guest from 203.0.113.9 port 44380 ssh2
+Dec 14 08:37:16 servidor sshd[2221]: Accepted password for weverton from 192.168.0.51 port 59939 ssh2
+Dec 14 08:37:33 servidor sshd[2222]: Invalid user oracle from 203.0.113.9 port 53806
+Dec 14 08:37:52 servidor CRON[2223]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:38:07 servidor sshd[2224]: Disconnected from authenticating user root 198.51.100.23 port 43331 [preauth]
+Dec 14 08:38:27 servidor sshd[2225]: Failed password for maria from 192.168.0.50 port 53722 ssh2
+Dec 14 08:38:29 servidor sshd[2226]: Failed password for invalid user guest from 45.33.200.250 port 57058 ssh2
+Dec 14 08:38:33 servidor sshd[2227]: Accepted password for maria from 192.168.0.52 port 54856 ssh2
+Dec 14 08:38:47 servidor sshd[2228]: Failed password for invalid user ubuntu from 203.0.113.9 port 56495 ssh2
+Dec 14 08:38:58 servidor sshd[2229]: Invalid user oracle from 203.0.113.9 port 59197
+Dec 14 08:39:06 servidor sshd[2230]: Failed password for invalid user oracle from 203.0.113.9 port 58767 ssh2
+Dec 14 08:39:09 servidor sshd[2231]: Failed password for invalid user root from 203.0.113.9 port 49776 ssh2
+Dec 14 08:39:19 servidor sshd[2232]: Failed password for invalid user test from 203.0.113.9 port 48081 ssh2
+Dec 14 08:39:27 servidor sshd[2233]: Failed password for invalid user pi from 203.0.113.9 port 44414 ssh2
+Dec 14 08:39:28 servidor sshd[2234]: Failed password for joao from 192.168.0.51 port 56347 ssh2
+Dec 14 08:39:30 servidor sshd[2235]: Failed password for invalid user guest from 203.0.113.9 port 57177 ssh2
+Dec 14 08:39:32 servidor sshd[2236]: Disconnected from authenticating user root 198.51.100.23 port 42346 [preauth]
+Dec 14 08:39:35 servidor CRON[2237]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:39:50 servidor sshd[2238]: Failed password for joao from 192.168.0.52 port 51098 ssh2
+Dec 14 08:40:00 servidor sshd[2239]: Failed password for invalid user admin from 203.0.113.9 port 46904 ssh2
+Dec 14 08:40:16 servidor sshd[2240]: Accepted password for weverton from 192.168.0.50 port 55350 ssh2
+Dec 14 08:40:35 servidor sshd[2241]: Failed password for weverton from 192.168.0.50 port 56161 ssh2
+Dec 14 08:40:40 servidor sshd[2242]: Failed password for root from 198.51.100.23 port 53497 ssh2
+Dec 14 08:40:42 servidor sshd[2243]: Accepted password for maria from 192.168.0.51 port 54529 ssh2
+Dec 14 08:40:46 servidor sshd[2244]: Failed password for root from 198.51.100.23 port 51731 ssh2
+Dec 14 08:41:02 servidor sshd[2245]: Failed password for invalid user user from 203.0.113.9 port 49496 ssh2
+Dec 14 08:41:08 servidor sshd[2246]: Failed password for root from 198.51.100.23 port 49620 ssh2
+Dec 14 08:41:24 servidor sshd[2247]: Failed password for invalid user root from 45.33.121.122 port 45632 ssh2
+Dec 14 08:41:31 servidor sshd[2248]: Disconnected from authenticating user root 198.51.100.23 port 54148 [preauth]
+Dec 14 08:41:51 servidor sshd[2249]: Accepted password for maria from 192.168.0.52 port 57732 ssh2
+Dec 14 08:41:55 servidor sshd[2250]: Failed password for invalid user pi from 203.0.113.9 port 48139 ssh2
+Dec 14 08:42:13 servidor sshd[2251]: Failed password for invalid user pi from 203.0.113.9 port 57134 ssh2
+Dec 14 08:42:21 servidor sshd[2252]: Failed password for invalid user admin from 203.0.113.9 port 40794 ssh2
+Dec 14 08:42:30 servidor sshd[2253]: Invalid user deploy from 203.0.113.9 port 54187
+Dec 14 08:42:46 servidor sshd[2254]: Failed password for invalid user ubuntu from 203.0.113.9 port 52136 ssh2
+Dec 14 08:42:55 servidor sshd[2255]: Invalid user pi from 203.0.113.9 port 57039
+Dec 14 08:43:06 servidor sshd[2256]: Failed password for invalid user test from 45.33.158.136 port 50505 ssh2
+Dec 14 08:43:26 servidor sshd[2257]: Failed password for weverton from 192.168.0.51 port 57723 ssh2
+Dec 14 08:43:35 servidor CRON[2258]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:43:44 servidor sshd[2259]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:43:48 servidor sshd[2260]: Invalid user root from 203.0.113.9 port 56383
+Dec 14 08:44:08 servidor sshd[2261]: Failed password for root from 198.51.100.23 port 56331 ssh2
+Dec 14 08:44:24 servidor sshd[2262]: Failed password for root from 198.51.100.23 port 45755 ssh2
+Dec 14 08:44:28 servidor sshd[2263]: Failed password for weverton from 192.168.0.52 port 52471 ssh2
+Dec 14 08:44:40 servidor sshd[2264]: Failed password for root from 198.51.100.23 port 44932 ssh2
+Dec 14 08:44:56 servidor sshd[2265]: Accepted password for joao from 192.168.0.50 port 50521 ssh2
+Dec 14 08:45:16 servidor sshd[2266]: Invalid user test from 203.0.113.9 port 44576
+Dec 14 08:45:34 servidor sshd[2267]: Disconnected from authenticating user root 198.51.100.23 port 54711 [preauth]
+Dec 14 08:45:46 servidor sshd[2268]: Failed password for weverton from 192.168.0.50 port 51722 ssh2
+Dec 14 08:45:48 servidor sshd[2269]: Disconnected from authenticating user root 198.51.100.23 port 54178 [preauth]
+Dec 14 08:46:03 servidor sshd[2270]: Failed password for root from 198.51.100.23 port 40391 ssh2
+Dec 14 08:46:09 servidor sshd[2271]: Accepted password for joao from 192.168.0.51 port 55407 ssh2
+Dec 14 08:46:22 servidor CRON[2272]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:46:32 servidor sshd[2273]: Failed password for weverton from 192.168.0.52 port 54512 ssh2
+Dec 14 08:46:44 servidor sshd[2274]: Failed password for invalid user admin from 203.0.113.9 port 43458 ssh2
+Dec 14 08:46:53 servidor sshd[2275]: Disconnected from authenticating user root 198.51.100.23 port 48431 [preauth]
+Dec 14 08:47:07 servidor sshd[2276]: Accepted password for joao from 192.168.0.52 port 55227 ssh2
+Dec 14 08:47:25 servidor sshd[2277]: Failed password for invalid user deploy from 203.0.113.9 port 53539 ssh2
+Dec 14 08:47:37 servidor sshd[2278]: Failed password for root from 198.51.100.23 port 43990 ssh2
+Dec 14 08:47:57 servidor sshd[2279]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:48:17 servidor sshd[2280]: Accepted password for maria from 192.168.0.50 port 57670 ssh2
+Dec 14 08:48:32 servidor CRON[2281]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:48:40 servidor sshd[2282]: Failed password for invalid user deploy from 203.0.113.9 port 48870 ssh2
+Dec 14 08:48:41 servidor sshd[2283]: Failed password for invalid user user from 203.0.113.9 port 42133 ssh2
+Dec 14 08:48:55 servidor sshd[2284]: Failed password for invalid user user from 203.0.113.9 port 50320 ssh2
+Dec 14 08:49:14 servidor sshd[2285]: Failed password for invalid user test from 203.0.113.9 port 51604 ssh2
+Dec 14 08:49:24 servidor sshd[2286]: Invalid user guest from 203.0.113.9 port 59277
+Dec 14 08:49:26 servidor sshd[2287]: Failed password for weverton from 192.168.0.52 port 55800 ssh2
+Dec 14 08:49:38 servidor sshd[2288]: Disconnected from authenticating user root 198.51.100.23 port 43640 [preauth]
+Dec 14 08:49:53 servidor CRON[2289]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:50:10 servidor CRON[2290]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:50:17 servidor sshd[2291]: Failed password for invalid user pi from 45.33.46.5 port 43186 ssh2
+Dec 14 08:50:19 servidor CRON[2292]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:50:26 servidor CRON[2293]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:50:46 servidor sshd[2294]: Failed password for root from 198.51.100.23 port 40180 ssh2
+Dec 14 08:50:47 servidor sshd[2295]: Accepted password for maria from 192.168.0.52 port 56994 ssh2
+Dec 14 08:51:00 servidor CRON[2296]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:51:02 servidor sshd[2297]: Failed password for invalid user oracle from 203.0.113.9 port 52986 ssh2
+Dec 14 08:51:13 servidor sshd[2298]: Accepted password for joao from 192.168.0.51 port 53646 ssh2
+Dec 14 08:51:20 servidor sshd[2299]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:51:25 servidor sshd[2300]: Accepted password for weverton from 192.168.0.51 port 58282 ssh2
+Dec 14 08:51:43 servidor sshd[2301]: Accepted password for weverton from 192.168.0.52 port 58518 ssh2
+Dec 14 08:51:59 servidor sshd[2302]: Disconnected from authenticating user root 198.51.100.23 port 56394 [preauth]
+Dec 14 08:52:10 servidor sshd[2303]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:52:22 servidor sshd[2304]: Accepted password for joao from 192.168.0.50 port 52782 ssh2
+Dec 14 08:52:37 servidor sshd[2305]: Failed password for invalid user oracle from 203.0.113.9 port 48397 ssh2
+Dec 14 08:52:48 servidor sshd[2306]: Failed password for invalid user admin from 203.0.113.9 port 59988 ssh2
+Dec 14 08:53:04 servidor CRON[2307]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:53:24 servidor sshd[2308]: Failed password for root from 198.51.100.23 port 48516 ssh2
+Dec 14 08:53:40 servidor sshd[2309]: Invalid user guest from 203.0.113.9 port 43061
+Dec 14 08:54:00 servidor sshd[2310]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:54:14 servidor sshd[2311]: Failed password for invalid user oracle from 203.0.113.9 port 53589 ssh2
+Dec 14 08:54:26 servidor CRON[2312]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:54:29 servidor sshd[2313]: Failed password for invalid user oracle from 203.0.113.9 port 40370 ssh2
+Dec 14 08:54:37 servidor CRON[2314]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:54:47 servidor sshd[2315]: Disconnected from authenticating user root 198.51.100.23 port 41900 [preauth]
+Dec 14 08:54:51 servidor sshd[2316]: Accepted password for maria from 192.168.0.50 port 57641 ssh2
+Dec 14 08:55:03 servidor sshd[2317]: Disconnected from authenticating user root 198.51.100.23 port 47550 [preauth]
+Dec 14 08:55:07 servidor sshd[2318]: Failed password for invalid user guest from 203.0.113.9 port 45207 ssh2
+Dec 14 08:55:15 servidor sshd[2319]: Failed password for root from 198.51.100.23 port 57942 ssh2
+Dec 14 08:55:32 servidor sshd[2320]: Invalid user oracle from 203.0.113.9 port 54833
+Dec 14 08:55:47 servidor sshd[2321]: Accepted password for weverton from 192.168.0.51 port 55962 ssh2
+Dec 14 08:55:53 servidor sshd[2322]: Accepted password for weverton from 192.168.0.50 port 53223 ssh2
+Dec 14 08:56:00 servidor sshd[2323]: Invalid user root from 203.0.113.9 port 41337
+Dec 14 08:56:07 servidor sshd[2324]: Invalid user ubuntu from 203.0.113.9 port 51709
+Dec 14 08:56:16 servidor sshd[2325]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 08:56:33 servidor CRON[2326]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:56:47 servidor sshd[2327]: Accepted password for joao from 192.168.0.52 port 58957 ssh2
+Dec 14 08:56:57 servidor sshd[2328]: Failed password for invalid user user from 203.0.113.9 port 56439 ssh2
+Dec 14 08:57:02 servidor sshd[2329]: Failed password for invalid user root from 203.0.113.9 port 50923 ssh2
+Dec 14 08:57:06 servidor sshd[2330]: Disconnected from authenticating user root 198.51.100.23 port 49564 [preauth]
+Dec 14 08:57:08 servidor sshd[2331]: Failed password for invalid user deploy from 203.0.113.9 port 54867 ssh2
+Dec 14 08:57:27 servidor sshd[2332]: Disconnected from authenticating user root 198.51.100.23 port 50087 [preauth]
+Dec 14 08:57:39 servidor sshd[2333]: Failed password for invalid user guest from 203.0.113.9 port 59752 ssh2
+Dec 14 08:57:45 servidor sshd[2334]: Failed password for maria from 192.168.0.52 port 52076 ssh2
+Dec 14 08:58:01 servidor CRON[2335]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 08:58:08 servidor sshd[2336]: Failed password for invalid user user from 203.0.113.9 port 59237 ssh2
+Dec 14 08:58:16 servidor sshd[2337]: Disconnected from authenticating user root 198.51.100.23 port 47137 [preauth]
+Dec 14 08:58:23 servidor sshd[2338]: Failed password for invalid user pi from 203.0.113.9 port 59713 ssh2
+Dec 14 08:58:36 servidor sshd[2339]: Failed password for invalid user root from 203.0.113.9 port 58799 ssh2
+Dec 14 08:58:50 servidor sshd[2340]: Failed password for invalid user root from 203.0.113.9 port 57184 ssh2
+Dec 14 08:59:10 servidor sshd[2341]: Failed password for root from 198.51.100.23 port 53679 ssh2
+Dec 14 08:59:11 servidor sshd[2342]: Invalid user deploy from 203.0.113.9 port 45430
+Dec 14 08:59:29 servidor sshd[2343]: Invalid user postgres from 203.0.113.9 port 53398
+Dec 14 08:59:41 servidor sshd[2344]: Invalid user test from 203.0.113.9 port 47459
+Dec 14 08:59:47 servidor sshd[2345]: Invalid user ubuntu from 203.0.113.9 port 51923
+Dec 14 08:59:53 servidor sshd[2346]: Failed password for root from 198.51.100.23 port 48419 ssh2
+Dec 14 09:00:04 servidor sshd[2347]: Accepted password for joao from 192.168.0.52 port 55148 ssh2
+Dec 14 09:00:17 servidor sshd[2348]: Accepted password for weverton from 192.168.0.51 port 58640 ssh2
+Dec 14 09:00:27 servidor sshd[2349]: Accepted password for weverton from 192.168.0.52 port 59529 ssh2
+Dec 14 09:00:29 servidor sshd[2350]: Disconnected from authenticating user root 198.51.100.23 port 46355 [preauth]
+Dec 14 09:00:48 servidor sshd[2351]: Accepted password for weverton from 192.168.0.51 port 51140 ssh2
+Dec 14 09:00:54 servidor sshd[2352]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:01:11 servidor sshd[2353]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:01:30 servidor sshd[2354]: Failed password for joao from 192.168.0.50 port 56525 ssh2
+Dec 14 09:01:46 servidor sshd[2355]: Disconnected from authenticating user root 198.51.100.23 port 42359 [preauth]
+Dec 14 09:02:06 servidor sshd[2356]: Failed password for invalid user test from 203.0.113.9 port 40286 ssh2
+Dec 14 09:02:10 servidor sshd[2357]: Failed password for invalid user oracle from 203.0.113.9 port 46027 ssh2
+Dec 14 09:02:11 servidor sshd[2358]: Accepted password for weverton from 192.168.0.51 port 52820 ssh2
+Dec 14 09:02:31 servidor sshd[2359]: Accepted password for joao from 192.168.0.52 port 59930 ssh2
+Dec 14 09:02:46 servidor sshd[2360]: Failed password for maria from 192.168.0.51 port 51506 ssh2
+Dec 14 09:02:48 servidor sshd[2361]: Accepted password for weverton from 192.168.0.52 port 59250 ssh2
+Dec 14 09:03:05 servidor sshd[2362]: Accepted password for joao from 192.168.0.50 port 50990 ssh2
+Dec 14 09:03:12 servidor sshd[2363]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:03:31 servidor sshd[2364]: Failed password for invalid user ubuntu from 203.0.113.9 port 43161 ssh2
+Dec 14 09:03:51 servidor sshd[2365]: Invalid user deploy from 203.0.113.9 port 49294
+Dec 14 09:03:53 servidor CRON[2366]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:04:00 servidor sshd[2367]: Failed password for invalid user deploy from 203.0.113.9 port 53625 ssh2
+Dec 14 09:04:11 servidor sshd[2368]: Failed password for invalid user guest from 203.0.113.9 port 53144 ssh2
+Dec 14 09:04:27 servidor sshd[2369]: Accepted password for weverton from 192.168.0.51 port 56869 ssh2
+Dec 14 09:04:39 servidor sshd[2370]: Disconnected from authenticating user root 198.51.100.23 port 46270 [preauth]
+Dec 14 09:04:40 servidor sshd[2371]: Failed password for joao from 192.168.0.50 port 54949 ssh2
+Dec 14 09:04:58 servidor sshd[2372]: Failed password for invalid user user from 203.0.113.9 port 48645 ssh2
+Dec 14 09:04:59 servidor sshd[2373]: Failed password for invalid user ubuntu from 203.0.113.9 port 49455 ssh2
+Dec 14 09:05:13 servidor sshd[2374]: Failed password for invalid user guest from 203.0.113.9 port 41070 ssh2
+Dec 14 09:05:23 servidor sshd[2375]: Failed password for invalid user admin from 203.0.113.9 port 55236 ssh2
+Dec 14 09:05:38 servidor sshd[2376]: Invalid user root from 203.0.113.9 port 59874
+Dec 14 09:05:47 servidor CRON[2377]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:06:01 servidor sshd[2378]: Failed password for invalid user guest from 203.0.113.9 port 52576 ssh2
+Dec 14 09:06:06 servidor sshd[2379]: Accepted password for joao from 192.168.0.52 port 59208 ssh2
+Dec 14 09:06:19 servidor sshd[2380]: Failed password for root from 198.51.100.23 port 56770 ssh2
+Dec 14 09:06:22 servidor sshd[2381]: Failed password for invalid user test from 203.0.113.9 port 59399 ssh2
+Dec 14 09:06:28 servidor sshd[2382]: Failed password for root from 198.51.100.23 port 57647 ssh2
+Dec 14 09:06:37 servidor CRON[2383]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:06:46 servidor sshd[2384]: Accepted password for weverton from 192.168.0.51 port 51690 ssh2
+Dec 14 09:06:56 servidor sshd[2385]: Disconnected from authenticating user root 198.51.100.23 port 44052 [preauth]
+Dec 14 09:07:15 servidor CRON[2386]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:07:26 servidor sshd[2387]: Failed password for root from 198.51.100.23 port 54108 ssh2
+Dec 14 09:07:38 servidor sshd[2388]: Failed password for root from 198.51.100.23 port 58380 ssh2
+Dec 14 09:07:41 servidor sshd[2389]: Failed password for root from 198.51.100.23 port 58044 ssh2
+Dec 14 09:07:57 servidor sshd[2390]: Failed password for invalid user test from 203.0.113.9 port 55728 ssh2
+Dec 14 09:08:07 servidor sshd[2391]: Invalid user root from 203.0.113.9 port 49341
+Dec 14 09:08:20 servidor sshd[2392]: Failed password for root from 198.51.100.23 port 57261 ssh2
+Dec 14 09:08:38 servidor sshd[2393]: Failed password for invalid user deploy from 203.0.113.9 port 53969 ssh2
+Dec 14 09:08:48 servidor sshd[2394]: Failed password for root from 198.51.100.23 port 43278 ssh2
+Dec 14 09:09:07 servidor sshd[2395]: Failed password for invalid user ubuntu from 203.0.113.9 port 46737 ssh2
+Dec 14 09:09:21 servidor sshd[2396]: Disconnected from authenticating user root 198.51.100.23 port 46250 [preauth]
+Dec 14 09:09:31 servidor sshd[2397]: Accepted password for joao from 192.168.0.52 port 59188 ssh2
+Dec 14 09:09:47 servidor sshd[2398]: Failed password for invalid user deploy from 45.33.110.12 port 58962 ssh2
+Dec 14 09:10:06 servidor sshd[2399]: Failed password for invalid user user from 203.0.113.9 port 48478 ssh2
+Dec 14 09:10:10 servidor sshd[2400]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:10:20 servidor sshd[2401]: Accepted password for joao from 192.168.0.52 port 54037 ssh2
+Dec 14 09:10:36 servidor sshd[2402]: Failed password for root from 198.51.100.23 port 46550 ssh2
+Dec 14 09:10:38 servidor sshd[2403]: Invalid user oracle from 203.0.113.9 port 46006
+Dec 14 09:10:42 servidor sshd[2404]: Invalid user test from 203.0.113.9 port 57176
+Dec 14 09:10:43 servidor sshd[2405]: Invalid user root from 203.0.113.9 port 46564
+Dec 14 09:10:56 servidor sshd[2406]: Disconnected from authenticating user root 198.51.100.23 port 51727 [preauth]
+Dec 14 09:11:16 servidor sshd[2407]: Disconnected from authenticating user root 198.51.100.23 port 59654 [preauth]
+Dec 14 09:11:20 servidor sshd[2408]: Disconnected from authenticating user root 198.51.100.23 port 51539 [preauth]
+Dec 14 09:11:33 servidor sshd[2409]: Failed password for root from 198.51.100.23 port 52852 ssh2
+Dec 14 09:11:34 servidor CRON[2410]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:11:44 servidor sshd[2411]: Failed password for invalid user test from 203.0.113.9 port 58747 ssh2
+Dec 14 09:12:01 servidor CRON[2412]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:12:03 servidor sshd[2413]: Failed password for invalid user pi from 203.0.113.9 port 54971 ssh2
+Dec 14 09:12:08 servidor sshd[2414]: Failed password for root from 198.51.100.23 port 59722 ssh2
+Dec 14 09:12:20 servidor CRON[2415]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:12:31 servidor sshd[2416]: Disconnected from authenticating user root 198.51.100.23 port 57757 [preauth]
+Dec 14 09:12:43 servidor sshd[2417]: Failed password for invalid user pi from 203.0.113.9 port 55584 ssh2
+Dec 14 09:12:45 servidor sshd[2418]: Accepted password for maria from 192.168.0.51 port 58774 ssh2
+Dec 14 09:12:48 servidor sshd[2419]: Failed password for invalid user user from 203.0.113.9 port 51098 ssh2
+Dec 14 09:13:06 servidor sshd[2420]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:13:21 servidor sshd[2421]: Failed password for invalid user admin from 203.0.113.9 port 44214 ssh2
+Dec 14 09:13:27 servidor sshd[2422]: Disconnected from authenticating user root 198.51.100.23 port 43824 [preauth]
+Dec 14 09:13:30 servidor sshd[2423]: Failed password for invalid user ubuntu from 203.0.113.9 port 40547 ssh2
+Dec 14 09:13:50 servidor sshd[2424]: Failed password for invalid user postgres from 203.0.113.9 port 46396 ssh2
+Dec 14 09:14:04 servidor sshd[2425]: Failed password for invalid user test from 203.0.113.9 port 43631 ssh2
+Dec 14 09:14:12 servidor sshd[2426]: Failed password for invalid user user from 203.0.113.9 port 55710 ssh2
+Dec 14 09:14:29 servidor sshd[2427]: Accepted password for joao from 192.168.0.52 port 55133 ssh2
+Dec 14 09:14:37 servidor sshd[2428]: Accepted password for maria from 192.168.0.51 port 54182 ssh2
+Dec 14 09:14:47 servidor sshd[2429]: Disconnected from authenticating user root 198.51.100.23 port 51889 [preauth]
+Dec 14 09:14:56 servidor sshd[2430]: Accepted password for weverton from 192.168.0.52 port 55498 ssh2
+Dec 14 09:15:10 servidor sshd[2431]: Failed password for invalid user test from 203.0.113.9 port 54222 ssh2
+Dec 14 09:15:17 servidor sshd[2432]: Accepted password for maria from 192.168.0.50 port 52171 ssh2
+Dec 14 09:15:20 servidor sshd[2433]: Failed password for invalid user admin from 203.0.113.9 port 58165 ssh2
+Dec 14 09:15:33 servidor sshd[2434]: Failed password for root from 198.51.100.23 port 55756 ssh2
+Dec 14 09:15:39 servidor sshd[2435]: Invalid user admin from 203.0.113.9 port 46814
+Dec 14 09:15:56 servidor sshd[2436]: Disconnected from authenticating user root 198.51.100.23 port 44146 [preauth]
+Dec 14 09:15:59 servidor sshd[2437]: Accepted password for weverton from 192.168.0.52 port 52806 ssh2
+Dec 14 09:16:05 servidor sshd[2438]: Disconnected from authenticating user root 198.51.100.23 port 43831 [preauth]
+Dec 14 09:16:22 servidor sshd[2439]: Failed password for root from 198.51.100.23 port 46151 ssh2
+Dec 14 09:16:42 servidor sshd[2440]: Failed password for invalid user deploy from 203.0.113.9 port 44885 ssh2
+Dec 14 09:16:52 servidor sshd[2441]: Failed password for root from 198.51.100.23 port 59023 ssh2
+Dec 14 09:17:05 servidor sshd[2442]: Failed password for maria from 192.168.0.51 port 50305 ssh2
+Dec 14 09:17:16 servidor sshd[2443]: Failed password for invalid user user from 203.0.113.9 port 57441 ssh2
+Dec 14 09:17:17 servidor sshd[2444]: Failed password for root from 198.51.100.23 port 50139 ssh2
+Dec 14 09:17:18 servidor sshd[2445]: Failed password for invalid user ubuntu from 203.0.113.9 port 53162 ssh2
+Dec 14 09:17:19 servidor sshd[2446]: Failed password for root from 198.51.100.23 port 57281 ssh2
+Dec 14 09:17:39 servidor sshd[2447]: Failed password for invalid user pi from 203.0.113.9 port 43551 ssh2
+Dec 14 09:17:56 servidor sshd[2448]: Failed password for root from 198.51.100.23 port 55226 ssh2
+Dec 14 09:18:06 servidor CRON[2449]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:18:17 servidor sshd[2450]: Accepted password for weverton from 192.168.0.50 port 54986 ssh2
+Dec 14 09:18:28 servidor sshd[2451]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:18:29 servidor sshd[2452]: Failed password for invalid user test from 203.0.113.9 port 55878 ssh2
+Dec 14 09:18:30 servidor sshd[2453]: Failed password for invalid user test from 203.0.113.9 port 51906 ssh2
+Dec 14 09:18:41 servidor sshd[2454]: Failed password for root from 198.51.100.23 port 46342 ssh2
+Dec 14 09:18:54 servidor CRON[2455]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:19:05 servidor sshd[2456]: Failed password for root from 198.51.100.23 port 56305 ssh2
+Dec 14 09:19:13 servidor CRON[2457]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:19:32 servidor sshd[2458]: Invalid user guest from 203.0.113.9 port 53770
+Dec 14 09:19:38 servidor sshd[2459]: Invalid user user from 203.0.113.9 port 47766
+Dec 14 09:19:50 servidor sshd[2460]: Accepted password for maria from 192.168.0.50 port 50728 ssh2
+Dec 14 09:19:59 servidor sshd[2461]: Failed password for invalid user admin from 203.0.113.9 port 54186 ssh2
+Dec 14 09:20:02 servidor sshd[2462]: Failed password for invalid user deploy from 203.0.113.9 port 41095 ssh2
+Dec 14 09:20:09 servidor sshd[2463]: Disconnected from authenticating user root 198.51.100.23 port 40428 [preauth]
+Dec 14 09:20:13 servidor sshd[2464]: Disconnected from authenticating user root 198.51.100.23 port 55224 [preauth]
+Dec 14 09:20:25 servidor sshd[2465]: Failed password for root from 198.51.100.23 port 41074 ssh2
+Dec 14 09:20:45 servidor sshd[2466]: Failed password for invalid user root from 203.0.113.9 port 47856 ssh2
+Dec 14 09:21:00 servidor CRON[2467]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:21:01 servidor sshd[2468]: Disconnected from authenticating user root 198.51.100.23 port 46408 [preauth]
+Dec 14 09:21:14 servidor sshd[2469]: Invalid user deploy from 203.0.113.9 port 49148
+Dec 14 09:21:21 servidor sshd[2470]: Failed password for invalid user user from 45.33.187.204 port 41991 ssh2
+Dec 14 09:21:39 servidor CRON[2471]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:21:44 servidor sshd[2472]: Failed password for root from 198.51.100.23 port 58044 ssh2
+Dec 14 09:22:04 servidor sshd[2473]: Accepted password for weverton from 192.168.0.50 port 57427 ssh2
+Dec 14 09:22:14 servidor sshd[2474]: Failed password for weverton from 192.168.0.51 port 56741 ssh2
+Dec 14 09:22:22 servidor CRON[2475]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:22:27 servidor sshd[2476]: Disconnected from authenticating user root 198.51.100.23 port 47409 [preauth]
+Dec 14 09:22:45 servidor sshd[2477]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:22:53 servidor sshd[2478]: Failed password for invalid user ubuntu from 203.0.113.9 port 47765 ssh2
+Dec 14 09:23:00 servidor sshd[2479]: Invalid user admin from 203.0.113.9 port 55604
+Dec 14 09:23:14 servidor sshd[2480]: Failed password for invalid user pi from 45.33.177.156 port 51999 ssh2
+Dec 14 09:23:26 servidor sshd[2481]: Failed password for invalid user oracle from 203.0.113.9 port 55501 ssh2
+Dec 14 09:23:28 servidor sshd[2482]: Accepted password for maria from 192.168.0.51 port 56064 ssh2
+Dec 14 09:23:35 servidor sshd[2483]: Accepted password for joao from 192.168.0.52 port 54978 ssh2
+Dec 14 09:23:50 servidor CRON[2484]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:24:09 servidor sshd[2485]: Failed password for maria from 192.168.0.50 port 57819 ssh2
+Dec 14 09:24:26 servidor sshd[2486]: Failed password for invalid user deploy from 203.0.113.9 port 54926 ssh2
+Dec 14 09:24:30 servidor sshd[2487]: Accepted password for weverton from 192.168.0.52 port 53781 ssh2
+Dec 14 09:24:40 servidor sshd[2488]: Failed password for invalid user user from 203.0.113.9 port 56980 ssh2
+Dec 14 09:24:47 servidor sshd[2489]: Failed password for invalid user admin from 203.0.113.9 port 44541 ssh2
+Dec 14 09:24:52 servidor sshd[2490]: Failed password for invalid user ubuntu from 203.0.113.9 port 49852 ssh2
+Dec 14 09:25:02 servidor sshd[2491]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:25:08 servidor sshd[2492]: Accepted password for weverton from 192.168.0.50 port 59122 ssh2
+Dec 14 09:25:21 servidor sshd[2493]: Failed password for joao from 192.168.0.52 port 56348 ssh2
+Dec 14 09:25:40 servidor CRON[2494]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:25:59 servidor sshd[2495]: Disconnected from authenticating user root 198.51.100.23 port 52765 [preauth]
+Dec 14 09:26:19 servidor sshd[2496]: Failed password for invalid user root from 203.0.113.9 port 56950 ssh2
+Dec 14 09:26:36 servidor sshd[2497]: Accepted password for weverton from 192.168.0.52 port 59384 ssh2
+Dec 14 09:26:55 servidor sshd[2498]: Failed password for invalid user pi from 203.0.113.9 port 51296 ssh2
+Dec 14 09:27:14 servidor sshd[2499]: Failed password for invalid user user from 203.0.113.9 port 44084 ssh2
+Dec 14 09:27:21 servidor sshd[2500]: Failed password for root from 198.51.100.23 port 51471 ssh2
+Dec 14 09:27:25 servidor sshd[2501]: Failed password for root from 198.51.100.23 port 58944 ssh2
+Dec 14 09:27:36 servidor sshd[2502]: Invalid user guest from 203.0.113.9 port 46514
+Dec 14 09:27:51 servidor sshd[2503]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:28:09 servidor sshd[2504]: Failed password for invalid user ubuntu from 203.0.113.9 port 56388 ssh2
+Dec 14 09:28:24 servidor sshd[2505]: Failed password for joao from 192.168.0.51 port 54763 ssh2
+Dec 14 09:28:36 servidor CRON[2506]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:28:38 servidor sshd[2507]: Disconnected from authenticating user root 198.51.100.23 port 47498 [preauth]
+Dec 14 09:28:49 servidor sshd[2508]: Failed password for invalid user admin from 203.0.113.9 port 57284 ssh2
+Dec 14 09:28:53 servidor sshd[2509]: Failed password for root from 198.51.100.23 port 51128 ssh2
+Dec 14 09:28:58 servidor sshd[2510]: Disconnected from authenticating user root 198.51.100.23 port 59879 [preauth]
+Dec 14 09:29:16 servidor sshd[2511]: Accepted password for joao from 192.168.0.52 port 53886 ssh2
+Dec 14 09:29:29 servidor CRON[2512]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:29:48 servidor sshd[2513]: Failed password for invalid user guest from 45.33.182.0 port 50231 ssh2
+Dec 14 09:30:02 servidor sshd[2514]: Failed password for root from 198.51.100.23 port 43807 ssh2
+Dec 14 09:30:16 servidor sshd[2515]: Failed password for invalid user admin from 45.33.9.236 port 51944 ssh2
+Dec 14 09:30:33 servidor CRON[2516]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:30:42 servidor sshd[2517]: Failed password for invalid user user from 203.0.113.9 port 51474 ssh2
+Dec 14 09:30:46 servidor sshd[2518]: Failed password for invalid user oracle from 45.33.182.234 port 58761 ssh2
+Dec 14 09:30:49 servidor sshd[2519]: Failed password for invalid user oracle from 203.0.113.9 port 46211 ssh2
+Dec 14 09:30:55 servidor sshd[2520]: Invalid user deploy from 203.0.113.9 port 42593
+Dec 14 09:30:57 servidor sshd[2521]: Failed password for invalid user guest from 203.0.113.9 port 41539 ssh2
+Dec 14 09:31:16 servidor sshd[2522]: Failed password for invalid user test from 203.0.113.9 port 56113 ssh2
+Dec 14 09:31:17 servidor sshd[2523]: Accepted password for weverton from 192.168.0.52 port 57951 ssh2
+Dec 14 09:31:22 servidor sshd[2524]: Invalid user test from 203.0.113.9 port 49732
+Dec 14 09:31:25 servidor sshd[2525]: Failed password for invalid user user from 203.0.113.9 port 50172 ssh2
+Dec 14 09:31:30 servidor sshd[2526]: Failed password for invalid user postgres from 203.0.113.9 port 50597 ssh2
+Dec 14 09:31:47 servidor sshd[2527]: Failed password for root from 198.51.100.23 port 53078 ssh2
+Dec 14 09:31:48 servidor sshd[2528]: Failed password for root from 198.51.100.23 port 56145 ssh2
+Dec 14 09:32:06 servidor CRON[2529]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:32:16 servidor sshd[2530]: Disconnected from authenticating user root 198.51.100.23 port 40278 [preauth]
+Dec 14 09:32:35 servidor CRON[2531]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:32:51 servidor sshd[2532]: Failed password for invalid user pi from 203.0.113.9 port 44536 ssh2
+Dec 14 09:33:05 servidor sshd[2533]: Failed password for invalid user admin from 203.0.113.9 port 49123 ssh2
+Dec 14 09:33:19 servidor sshd[2534]: Failed password for root from 198.51.100.23 port 53186 ssh2
+Dec 14 09:33:21 servidor sshd[2535]: Invalid user oracle from 203.0.113.9 port 55256
+Dec 14 09:33:26 servidor sshd[2536]: Accepted password for joao from 192.168.0.51 port 56678 ssh2
+Dec 14 09:33:43 servidor sshd[2537]: Failed password for invalid user user from 203.0.113.9 port 57401 ssh2
+Dec 14 09:33:47 servidor CRON[2538]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:34:04 servidor sshd[2539]: Failed password for weverton from 192.168.0.50 port 59880 ssh2
+Dec 14 09:34:19 servidor sshd[2540]: Failed password for invalid user deploy from 203.0.113.9 port 44415 ssh2
+Dec 14 09:34:35 servidor sshd[2541]: Invalid user guest from 203.0.113.9 port 56104
+Dec 14 09:34:45 servidor CRON[2542]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:34:55 servidor CRON[2543]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:35:02 servidor CRON[2544]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:35:07 servidor sshd[2545]: Failed password for invalid user pi from 203.0.113.9 port 59381 ssh2
+Dec 14 09:35:11 servidor sshd[2546]: Invalid user pi from 203.0.113.9 port 40885
+Dec 14 09:35:23 servidor sshd[2547]: Failed password for invalid user ubuntu from 203.0.113.9 port 45541 ssh2
+Dec 14 09:35:37 servidor CRON[2548]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:35:54 servidor sshd[2549]: Failed password for invalid user postgres from 203.0.113.9 port 58397 ssh2
+Dec 14 09:36:01 servidor sshd[2550]: Accepted password for joao from 192.168.0.51 port 53178 ssh2
+Dec 14 09:36:04 servidor sshd[2551]: Failed password for invalid user root from 203.0.113.9 port 43980 ssh2
+Dec 14 09:36:08 servidor sshd[2552]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:36:17 servidor sshd[2553]: Failed password for maria from 192.168.0.51 port 56399 ssh2
+Dec 14 09:36:33 servidor CRON[2554]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:36:50 servidor sshd[2555]: Accepted password for joao from 192.168.0.50 port 58276 ssh2
+Dec 14 09:37:03 servidor sshd[2556]: Failed password for invalid user root from 203.0.113.9 port 57382 ssh2
+Dec 14 09:37:08 servidor sshd[2557]: Failed password for invalid user user from 203.0.113.9 port 50654 ssh2
+Dec 14 09:37:09 servidor sshd[2558]: Invalid user ubuntu from 203.0.113.9 port 44361
+Dec 14 09:37:29 servidor sshd[2559]: Failed password for invalid user admin from 203.0.113.9 port 59873 ssh2
+Dec 14 09:37:41 servidor sshd[2560]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:37:47 servidor sshd[2561]: Failed password for invalid user root from 203.0.113.9 port 54041 ssh2
+Dec 14 09:37:50 servidor sshd[2562]: Failed password for root from 198.51.100.23 port 49228 ssh2
+Dec 14 09:38:02 servidor sshd[2563]: Accepted password for joao from 192.168.0.52 port 57026 ssh2
+Dec 14 09:38:10 servidor sshd[2564]: Failed password for invalid user user from 203.0.113.9 port 57970 ssh2
+Dec 14 09:38:11 servidor sshd[2565]: Accepted password for joao from 192.168.0.52 port 56440 ssh2
+Dec 14 09:38:31 servidor sshd[2566]: Disconnected from authenticating user root 198.51.100.23 port 43744 [preauth]
+Dec 14 09:38:39 servidor sshd[2567]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:38:52 servidor sshd[2568]: Failed password for invalid user pi from 203.0.113.9 port 58674 ssh2
+Dec 14 09:38:57 servidor sshd[2569]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:39:12 servidor sshd[2570]: Accepted password for weverton from 192.168.0.50 port 52886 ssh2
+Dec 14 09:39:25 servidor sshd[2571]: Failed password for invalid user test from 203.0.113.9 port 49710 ssh2
+Dec 14 09:39:44 servidor sshd[2572]: Disconnected from authenticating user root 198.51.100.23 port 59016 [preauth]
+Dec 14 09:39:58 servidor sshd[2573]: Failed password for invalid user pi from 203.0.113.9 port 57281 ssh2
+Dec 14 09:40:08 servidor sshd[2574]: Accepted password for weverton from 192.168.0.52 port 54164 ssh2
+Dec 14 09:40:17 servidor sshd[2575]: Failed password for invalid user ubuntu from 203.0.113.9 port 49801 ssh2
+Dec 14 09:40:25 servidor sshd[2576]: Accepted password for maria from 192.168.0.51 port 51681 ssh2
+Dec 14 09:40:38 servidor sshd[2577]: Accepted password for weverton from 192.168.0.50 port 52167 ssh2
+Dec 14 09:40:50 servidor sshd[2578]: Disconnected from authenticating user root 198.51.100.23 port 46810 [preauth]
+Dec 14 09:41:02 servidor sshd[2579]: Failed password for invalid user ubuntu from 203.0.113.9 port 47877 ssh2
+Dec 14 09:41:15 servidor sshd[2580]: Disconnected from authenticating user root 198.51.100.23 port 59615 [preauth]
+Dec 14 09:41:26 servidor sshd[2581]: Disconnected from authenticating user root 198.51.100.23 port 47540 [preauth]
+Dec 14 09:41:33 servidor sshd[2582]: Failed password for invalid user guest from 203.0.113.9 port 43118 ssh2
+Dec 14 09:41:39 servidor sshd[2583]: Failed password for invalid user guest from 203.0.113.9 port 56176 ssh2
+Dec 14 09:41:46 servidor sshd[2584]: Failed password for root from 198.51.100.23 port 58379 ssh2
+Dec 14 09:42:00 servidor sshd[2585]: Failed password for root from 198.51.100.23 port 56026 ssh2
+Dec 14 09:42:05 servidor sshd[2586]: Disconnected from authenticating user root 198.51.100.23 port 52031 [preauth]
+Dec 14 09:42:19 servidor sshd[2587]: Failed password for invalid user guest from 45.33.96.96 port 51829 ssh2
+Dec 14 09:42:20 servidor CRON[2588]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:42:34 servidor sshd[2589]: Failed password for invalid user pi from 203.0.113.9 port 43488 ssh2
+Dec 14 09:42:42 servidor sshd[2590]: Accepted password for joao from 192.168.0.52 port 51178 ssh2
+Dec 14 09:43:01 servidor CRON[2591]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 14 09:43:09 servidor sshd[2592]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.9
+Dec 14 09:43:22 servidor sshd[2593]: Failed password for root from 198.51.100.23 port 40327 ssh2
+Dec 14 09:43:36 servidor sshd[2594]: Failed password for invalid user deploy from 203.0.113.9 port 44023 ssh2
+Dec 14 09:43:55 servidor sshd[2595]: Failed password for maria from 192.168.0.50 port 51706 ssh2
+Dec 14 09:44:11 servidor sshd[2596]: Invalid user admin from 203.0.113.9 port 58279
+Dec 14 09:44:20 servidor sshd[2597]: Failed password for invalid user ubuntu from 203.0.113.9 port 49752 ssh2
+Dec 14 09:44:31 servidor sshd[2598]: Accepted password for maria from 192.168.0.52 port 56152 ssh2
+Dec 14 09:44:41 servidor sshd[2599]: Accepted password for weverton from 192.168.0.51 port 52647 ssh2
+Dec 14 09:44:57 servidor sshd[2600]: Failed password for weverton from 192.168.0.51 port 53737 ssh2
