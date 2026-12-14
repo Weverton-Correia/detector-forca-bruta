@@ -2,7 +2,13 @@ import csv
 import datetime
 import ipaddress
 import sys
-import xml.etree.ElementTree as ET
+
+# defusedxml em vez de xml.etree: o XML vem de um log que pode ter sido
+# adulterado, e a biblioteca padrão é vulnerável a ataques de XML
+# (billion laughs, XXE). O defusedxml recusa esses casos.
+from defusedxml.common import DefusedXmlException
+from defusedxml.ElementTree import ParseError
+from defusedxml.ElementTree import fromstring as xml_fromstring
 
 LIMITE = 5  # a partir de quantas falhas o IP é considerado suspeito
 
@@ -17,7 +23,7 @@ def extrair_horario(lista):
     """
     primeira = lista[0]
     if "T" in primeira and primeira[0].isdigit():
-        data, resto = primeira.split("T", 1)
+        _data, resto = primeira.split("T", 1)
         return resto[:8]
     return lista[2]
 
@@ -57,10 +63,8 @@ def atualizar_horarios(info, horario):
     o log pode vir fora de ordem. Os horários no formato "08:05:09"
     (sempre com 2 dígitos) podem ser comparados como texto.
     """
-    if horario < info["primeira"]:
-        info["primeira"] = horario
-    if horario > info["ultima"]:
-        info["ultima"] = horario
+    info["primeira"] = min(info["primeira"], horario)
+    info["ultima"] = max(info["ultima"], horario)
 
 
 # ---------------------------------------------------------------------------
@@ -112,9 +116,15 @@ def ler_xml_windows(caminho):
     # O wevtutil gera vários <Event> soltos, sem uma tag em volta de todos.
     # O XML exige uma tag "raiz", então colocamos uma se precisar.
     try:
-        raiz = ET.fromstring(texto)
-    except ET.ParseError:
-        raiz = ET.fromstring("<Eventos>" + texto + "</Eventos>")
+        try:
+            raiz = xml_fromstring(texto)
+        except ParseError:
+            raiz = xml_fromstring("<Eventos>" + texto + "</Eventos>")
+    except DefusedXmlException:
+        # O arquivo tem entidades ou referências externas perigosas: isso
+        # já é um sinal de adulteração. Recusamos em vez de processar.
+        print(f"XML recusado: {caminho} contém entidades perigosas (possível ataque de XML).")
+        sys.exit(1)
 
     falhas = []
     # "{*}" ignora o namespace que o Windows coloca em todas as tags
@@ -256,13 +266,13 @@ def eh_interno(ip):
 
 def quantidade_de_falhas(item):
     """Usado pelo sorted: diz que a ordem é pela quantidade de falhas."""
-    ip, info = item
+    _ip, info = item
     return info["falhas"]
 
 
 def horario_da_primeira(item):
     """Usado pelo sorted: diz que a ordem é pelo horário da primeira falha."""
-    ip, info = item
+    _ip, info = item
     return info["primeira"]
 
 

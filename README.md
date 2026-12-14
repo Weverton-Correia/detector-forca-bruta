@@ -91,6 +91,7 @@ Os logs são fictícios. Os IPs externos usam as faixas reservadas para document
 ## Limitações e próximos passos
 
 - No Linux, lê só o formato `Failed password` do `sshd`. Ainda não lê `pam_unix ... authentication failure`.
+- Usa `defusedxml` para ler o XML do Windows, recusando arquivos com entidades perigosas (ataques de XML como billion laughs e XXE).
 - No XML do Windows, o horário vem em UTC (`SystemTime`), enquanto no CSV e no Excel exportados pelo PowerShell vem no horário local. Ao comparar fontes diferentes, é preciso converter para o mesmo fuso.
 - Compara horários como texto, o que só funciona dentro do mesmo dia. Para logs de vários dias, o caminho é converter com o módulo `datetime`.
 - A escolha da ordenação é feita por `input`, o que impede rodar o script agendado. Próximo passo: opção na linha de comando com `argparse`.
